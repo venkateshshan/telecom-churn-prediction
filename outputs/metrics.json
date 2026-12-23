@@ -1,0 +1,365 @@
+{
+  "best_model": "Logistic Regression",
+  "cv": {
+    "roc_auc": {
+      "Logistic Regression": 0.661,
+      "XGBoost": 0.661,
+      "LightGBM": 0.66,
+      "Random Forest": 0.653
+    },
+    "average_precision": {
+      "Logistic Regression": 0.573,
+      "XGBoost": 0.57,
+      "LightGBM": 0.572,
+      "Random Forest": 0.561
+    },
+    "recall": {
+      "Logistic Regression": 0.597,
+      "XGBoost": 0.596,
+      "LightGBM": 0.616,
+      "Random Forest": 0.596
+    },
+    "f1": {
+      "Logistic Regression": 0.567,
+      "XGBoost": 0.564,
+      "LightGBM": 0.572,
+      "Random Forest": 0.565
+    }
+  },
+  "test": {
+    "threshold": 0.55,
+    "ROC-AUC": 0.6632148354448157,
+    "PR-AUC": 0.5920865515985675,
+    "precision": 0.5815085158150851,
+    "recall": 0.46161274746499276,
+    "f1": 0.5146702557200539,
+    "customers targeted %": 32.879999999999995,
+    "top-decile churn rate %": 70.6,
+    "top-decile lift": 1.704490584258812,
+    "top-30% capture of churners %": 42.73297923708353
+  },
+  "threshold_table": [
+    {
+      "threshold": 0.42,
+      "precision": 0.4885145482388974,
+      "recall": 0.7701593433124094,
+      "f1": 0.5978260869565217,
+      "share_targeted": 0.653,
+      "profit": 49571.427250000066
+    },
+    {
+      "threshold": 0.5,
+      "precision": 0.5355069227333631,
+      "recall": 0.5789473684210527,
+      "f1": 0.5563805104408353,
+      "share_targeted": 0.4478,
+      "profit": 122856.08875
+    },
+    {
+      "threshold": 0.55,
+      "precision": 0.5815085158150851,
+      "recall": 0.46161274746499276,
+      "f1": 0.5146702557200539,
+      "share_targeted": 0.3288,
+      "profit": 159349.59600000008
+    }
+  ],
+  "t_recall": 0.42,
+  "deciles": [
+    {
+      "decile": 1,
+      "customers": 500,
+      "churners": 353,
+      "churn_rate": 0.706,
+      "lift": 1.704490584258812,
+      "cum_capture_%": 17.044905842588122
+    },
+    {
+      "decile": 2,
+      "customers": 500,
+      "churners": 282,
+      "churn_rate": 0.564,
+      "lift": 1.3616610333172379,
+      "cum_capture_%": 30.6615161757605
+    },
+    {
+      "decile": 3,
+      "customers": 500,
+      "churners": 250,
+      "churn_rate": 0.5,
+      "lift": 1.2071463061323031,
+      "cum_capture_%": 42.73297923708353
+    },
+    {
+      "decile": 4,
+      "customers": 500,
+      "churners": 220,
+      "churn_rate": 0.44,
+      "lift": 1.0622887493964268,
+      "cum_capture_%": 53.355866731047804
+    },
+    {
+      "decile": 5,
+      "customers": 500,
+      "churners": 203,
+      "churn_rate": 0.406,
+      "lift": 0.9802028005794302,
+      "cum_capture_%": 63.1578947368421
+    },
+    {
+      "decile": 6,
+      "customers": 500,
+      "churners": 194,
+      "churn_rate": 0.388,
+      "lift": 0.9367455335586673,
+      "cum_capture_%": 72.52535007242878
+    },
+    {
+      "decile": 7,
+      "customers": 500,
+      "churners": 176,
+      "churn_rate": 0.352,
+      "lift": 0.8498309995171414,
+      "cum_capture_%": 81.02366006760019
+    },
+    {
+      "decile": 8,
+      "customers": 500,
+      "churners": 154,
+      "churn_rate": 0.308,
+      "lift": 0.7436021245774987,
+      "cum_capture_%": 88.45968131337519
+    },
+    {
+      "decile": 9,
+      "customers": 500,
+      "churners": 142,
+      "churn_rate": 0.284,
+      "lift": 0.6856591018831482,
+      "cum_capture_%": 95.31627233220667
+    },
+    {
+      "decile": 10,
+      "customers": 500,
+      "churners": 97,
+      "churn_rate": 0.194,
+      "lift": 0.46837276677933365,
+      "cum_capture_%": 100.0
+    }
+  ],
+  "roi": {
+    "Model: p >= 0.55": {
+      "customers contacted": 1644.0,
+      "churners reached": 956.0,
+      "% of all churners reached": 46.161274746499274,
+      "campaign cost Rs": 325719.768,
+      "revenue retained Rs (before cost)": 570669.8400000001,
+      "net profit Rs": 159349.59600000008
+    },
+    "Model: top 30% risk": {
+      "customers contacted": 1500.0,
+      "churners reached": 885.0,
+      "% of all churners reached": 42.73297923708353,
+      "campaign cost Rs": 292953.846,
+      "revenue retained Rs (before cost)": 524860.0950000001,
+      "net profit Rs": 153177.23475000006
+    },
+    "Random 30%": {
+      "customers contacted": 1500.0,
+      "churners reached": 616.0,
+      "% of all churners reached": 29.74408498309995,
+      "campaign cost Rs": 472409.814,
+      "revenue retained Rs (before cost)": 422024.835,
+      "net profit Rs": -113688.70425000001
+    },
+    "Everyone": {
+      "customers contacted": 5000.0,
+      "churners reached": 2071.0,
+      "% of all churners reached": 100.0,
+      "campaign cost Rs": 1561698.844,
+      "revenue retained Rs (before cost)": 1415282.4750000003,
+      "net profit Rs": -358708.7402499998
+    }
+  },
+  "segments": [
+    {
+      "plan_type": "Postpaid",
+      "segment_value": "High",
+      "customers": 3028,
+      "actual_churn_pct": 31.142668428005283,
+      "avg_risk": 0.3849902754686124,
+      "high_risk_customers": 287,
+      "value_at_risk_12m_lakh": 144.51576479888863
+    },
+    {
+      "plan_type": "Postpaid",
+      "segment_value": "Low",
+      "customers": 73,
+      "actual_churn_pct": 32.87671232876712,
+      "avg_risk": 0.40519594946708204,
+      "high_risk_customers": 9,
+      "value_at_risk_12m_lakh": 1.3523610463995372
+    },
+    {
+      "plan_type": "Postpaid",
+      "segment_value": "Medium",
+      "customers": 4377,
+      "actual_churn_pct": 31.574137537125885,
+      "avg_risk": 0.3892610946480985,
+      "high_risk_customers": 453,
+      "value_at_risk_12m_lakh": 118.74880841484685
+    },
+    {
+      "plan_type": "Prepaid",
+      "segment_value": "High",
+      "customers": 1,
+      "actual_churn_pct": 0.0,
+      "avg_risk": 0.38266655667116173,
+      "high_risk_customers": 0,
+      "value_at_risk_12m_lakh": 0.03755152840600911
+    },
+    {
+      "plan_type": "Prepaid",
+      "segment_value": "Low",
+      "customers": 13048,
+      "actual_churn_pct": 45.30962599632127,
+      "avg_risk": 0.5335940521510709,
+      "high_risk_customers": 4884,
+      "value_at_risk_12m_lakh": 238.35971983158967
+    },
+    {
+      "plan_type": "Prepaid",
+      "segment_value": "Medium",
+      "customers": 4473,
+      "actual_churn_pct": 46.858931365973625,
+      "avg_risk": 0.548678756766951,
+      "high_risk_customers": 1867,
+      "value_at_risk_12m_lakh": 166.304342134541
+    }
+  ],
+  "reasons": [
+    {
+      "primary_reason": "Complaints / service",
+      "customers": 1796,
+      "avg_arpu": 412.7,
+      "actual_churn_pct": 59.7,
+      "value_at_risk_12m_lakh": 59.6
+    },
+    {
+      "primary_reason": "Billing & payment",
+      "customers": 1686,
+      "avg_arpu": 371.7,
+      "actual_churn_pct": 56.8,
+      "value_at_risk_12m_lakh": 50.1
+    },
+    {
+      "primary_reason": "Network quality",
+      "customers": 1475,
+      "avg_arpu": 402.4,
+      "actual_churn_pct": 58.6,
+      "value_at_risk_12m_lakh": 47.0
+    },
+    {
+      "primary_reason": "Competitor pressure",
+      "customers": 1307,
+      "avg_arpu": 424.4,
+      "actual_churn_pct": 61.1,
+      "value_at_risk_12m_lakh": 44.7
+    },
+    {
+      "primary_reason": "Poor experience (NPS/rating)",
+      "customers": 1236,
+      "avg_arpu": 406.0,
+      "actual_churn_pct": 59.6,
+      "value_at_risk_12m_lakh": 40.3
+    }
+  ],
+  "priority_counts": {
+    "P4 - monitor": 16900,
+    "P3 - low-cost digital nudge": 4893,
+    "P2 - personalised offer": 2920,
+    "P1 - call within 24h": 287
+  },
+  "top_shap": {
+    "plan_type_Prepaid": 0.1583792180580195,
+    "nps_score": 0.15398582526050072,
+    "received_competitor_offer_flag": 0.11683596380004489,
+    "service_rating_last_6m": 0.10179545314758649,
+    "tenure_months": 0.09763924925534946,
+    "network_issues_3m": 0.08343996428191709,
+    "recent_complaint_share": 0.07089441724404746,
+    "total_charges": 0.05892913910015384,
+    "detractor_flag": 0.05380464138611119,
+    "payment_risk_score": 0.052728772504168714,
+    "network_pain_score": 0.04261382545590095,
+    "num_complaints_3m": 0.04141792534851131,
+    "contract_type_No Contract": 0.03700546948621212,
+    "low_rating_flag": 0.03605788458535927,
+    "avg_payment_delay_days": 0.03601426289756653
+  },
+  "silent_churn_pct": 46.44201988992951,
+  "flags": [
+    {
+      "flag": "is_new_customer",
+      "churn_if_1": 56.0,
+      "churn_if_0": 39.8,
+      "share_of_base_%": 10.1
+    },
+    {
+      "flag": "low_rating_flag",
+      "churn_if_1": 54.2,
+      "churn_if_0": 39.8,
+      "share_of_base_%": 11.0
+    },
+    {
+      "flag": "detractor_flag",
+      "churn_if_1": 53.9,
+      "churn_if_0": 38.2,
+      "share_of_base_%": 20.4
+    },
+    {
+      "flag": "slow_resolution_flag",
+      "churn_if_1": 49.7,
+      "churn_if_0": 40.2,
+      "share_of_base_%": 12.9
+    },
+    {
+      "flag": "bill_shock_flag",
+      "churn_if_1": 44.4,
+      "churn_if_0": 40.7,
+      "share_of_base_%": 18.5
+    },
+    {
+      "flag": "low_engagement_flag",
+      "churn_if_1": 41.4,
+      "churn_if_0": 41.4,
+      "share_of_base_%": 4.2
+    },
+    {
+      "flag": "heavy_data_user",
+      "churn_if_1": 40.7,
+      "churn_if_0": 41.7,
+      "share_of_base_%": 25.0
+    }
+  ],
+  "validation": {
+    "rows": 25000,
+    "duplicate customer_id": 0,
+    "fully duplicate rows": 0,
+    "null cells": 0,
+    "age outside 18-100": 0,
+    "negative charges/usage": 0,
+    "NPS outside -100..100": 0,
+    "rating outside 1..5": 0,
+    "dropped_call_rate outside 0..1": 0,
+    "prepaid with a contract": 0,
+    "postpaid with \"No Contract\"": 0,
+    "plan category not matching plan type": 0,
+    "complaints_3m > complaints_12m": 0,
+    "resolution days > 0 but no complaints in 12m": 0,
+    "total_charges < monthly_charges": 71,
+    "total_charges far from tenure x monthly (ratio <0.5 or >2)": 0,
+    "ARPU below monthly charge": 0,
+    "no late flag but avg delay > 3 days": 6
+  }
+}
